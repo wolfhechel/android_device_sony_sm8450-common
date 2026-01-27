@@ -900,6 +900,13 @@ vendor/lib64/libspcom.so
 vendor/bin/keyprovd
 vendor/etc/init/init.keyprovd.rc
 
+# Limits
+vendor/bin/hw/vendor.qti.hardware.limits@1.1-service
+vendor/etc/init/vendor.qti.hardware.limits-service.rc
+vendor/etc/vintf/manifest/vendor.qti.hardware.limits-service.xml
+vendor/lib64/vendor.qti.hardware.limits@1.0.so
+vendor/lib64/vendor.qti.hardware.limits@1.1.so
+
 # Media
 odm/etc/media_profiles_V1_0.xml
 system_ext/lib64/libmmosal.so
